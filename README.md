@@ -1,3 +1,2 @@
-# Multi-OS Boot Latency Profiler
-
-Parses `systemd-analyze blame` & `critical-chain` across Bazzite, Fedora, Ubuntu, and Arch.
+# MultiOS_Boot_Latency_Profiler
+Auto-verified micro_utility.
